@@ -79,4 +79,4 @@ triggers, map native domain slang, and output a prioritized GTM action plan.
 | [multilocale-pseo-architect](https://github.com/andrewzhigun-alt/multilocale-pseo-architect) | Multi-locale pSEO, 301 anti-cannibalization, `hreflang` & zero-orphan crawl | Live |
 | [rich-snippets-jsonld-scaler](https://github.com/andrewzhigun-alt/rich-snippets-jsonld-scaler) | Scaling localized `Product` JSON-LD with EUR/USD offers & cluster reviews | Live |
 | **local-market-competitor-benchmark** | Country-level competitor & keyword cluster research before locale launch | **Current** |
-| `utility-saas-cro-auditor` | Above-the-fold dropzone UX, pricing alignment & conversion optimization | Planned |
+| [utility-saas-cro-auditor](https://github.com/andrewzhigun-alt/utility-saas-cro-auditor) | Above-the-fold dropzone UX, pricing alignment & conversion optimization | Live |
